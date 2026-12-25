@@ -1,4 +1,5 @@
 # Сегментация данных буровой установки
+Как запускать:
 
     pip install -r requirements.txt
     python segment.py    # получить submission.csv
